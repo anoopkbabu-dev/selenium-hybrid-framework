@@ -37,7 +37,7 @@ public class LoginPage extends CommonMethods
 	public void clickLogin()
 	{
 		logger.info("Before click on Login Btn attempt.");
-		clickButton("loginButtonXpathh");
+		clickButton("loginButtonXpath");
 		logger.info("Clicked login button");
 	}
 	
